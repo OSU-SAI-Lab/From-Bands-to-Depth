@@ -1,0 +1,45 @@
+# ---------------------------
+# Python cache / build files
+# ---------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+build/
+dist/
+
+# ---------------------------
+# Model checkpoints & weights
+# ---------------------------
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.npz
+*.npy
+*.onnx
+model_final*
+checkpoint/
+weights/
+*/model_final_initial
+*/model*.pth
+
+# Allow small demo tiles in sample_images/
+!sample_images/
+!sample_images/*.tif
+!sample_images/*.TIF
+!sample_images/*.jp2
+!sample_images/*.JP2
+
+
+# ---------------------------
+# Jupyter / OS-generated files
+# ---------------------------
+.ipynb_checkpoints/
+*.swp
+*.swo
+
+# Mac system
+.DS_Store
