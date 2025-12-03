@@ -235,7 +235,7 @@ huggingface-cli download rcsatyaki/Swin-BathyUNet \
 
 6. For an example implementation load the model above from Hugging Face and simply run: 
 ```
-python CAM.py
+python bandstodepth/CAM.py
 ```
 
 This script runs inference on three sample images and saves the results. There is also a sample job file to run on HPC clusters in case any help is needed. Make sure to include the correct file path after downloading the model.
