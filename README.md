@@ -26,7 +26,7 @@ This method handles all system-level dependencies including GDAL automatically.
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/satyakiroy10/From-Bands-to-Depth.git
+git clone https://github.com/OSU-SAI-Lab/From-Bands-to-Depth.git
 cd From-Bands-to-Depth
 ```
 
