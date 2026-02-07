@@ -42,9 +42,9 @@ conda activate bathy_env
 
 4. **Verify installation**
 ```bash
-python -c "import torch; import rasterio; import gdal; print('✓ All dependencies installed!')"
+python -c "import torch; import rasterio; import gdal; print('✓ All dependencies installed')"
 ```
-
+If there is a problem or error for gdal, simply install via pip install GDAL.
 #### Option 2: Using Pip (Manual Setup)
 
 If you prefer pip or already have system dependencies:
@@ -233,10 +233,22 @@ huggingface-cli download rcsatyaki/Swin-BathyUNet \
     --include "model_final" --local-dir ./models
 ```
 
-6. For an example implementation load the model above from Hugging Face and simply run: 
+6. For an example implementation as in the paper, load the model above from Hugging Face and simply run: 
 ```
-python bandstodepth/CAM.py
+python src/CAM.py
 ```
+Make sure the directory structure is as follows before running the script:
+
+From_Bands_to_Depth/
+├── sample_images/
+├── src/
+│   └── bathymetry/
+├── Results/
+├── model_final/
+├── requirements.txt
+├── requirements.yml
+├── job.sh
+└── README.md
 
 This script runs inference on three sample images and saves the results. There is also a sample job file to run on HPC clusters in case any help is needed. Make sure to include the correct file path after downloading the model.
 
