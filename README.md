@@ -226,7 +226,7 @@ The pretrained Swin-BathyUNet weights for Agia Napa is available on Hugging Face
 
 [Download model_final](https://huggingface.co/rcsatyaki/Swin-BathyUnet/tree/main)
 
-You can download it from the command line:
+You can download it from the command line as well:
 
 ```bash
 huggingface-cli download rcsatyaki/Swin-BathyUNet \
