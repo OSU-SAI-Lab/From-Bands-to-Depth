@@ -238,7 +238,7 @@ huggingface-cli download rcsatyaki/Swin-BathyUNet \
 python src/CAM.py
 ```
 Make sure the directory structure is as follows before running the script:
-
+```bash
 From_Bands_to_Depth/
 ├── sample_images/
 ├── src/
@@ -249,7 +249,7 @@ From_Bands_to_Depth/
 ├── requirements.yml
 ├── job.sh
 └── README.md
-
+```
 This script runs inference on three sample images and saves the results. There is also a sample job file to run on HPC clusters in case any help is needed. Make sure to include the correct file path after downloading the model.
 
 
