@@ -11,7 +11,7 @@
 
 # Activate conda environment, make sure to adjust the path to your conda installation and environment name
 source ~/miniconda3/bin/activate
-conda activate test_env
+conda activate bathy_env
 
 # Run the script
 python src/CAM.py
