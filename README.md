@@ -250,7 +250,7 @@ From_Bands_to_Depth/
 ├── job.sh
 └── README.md
 ```
-This script runs inference on three sample images and saves the results. There is also a sample job file to run on HPC clusters in case any help is needed. Make sure to include the correct file path after downloading the model.
+This script runs inference on three sample images and saves the results. There is also a sample job file to run on HPC clusters in case any help is needed. If using that, make sure the slurm commands are according to your system and you give appropriate partition and account name for smooth execution. Make sure to include the correct file path after downloading the model and having the same directory structure as shown above.
 
 
 Acknowledgements
