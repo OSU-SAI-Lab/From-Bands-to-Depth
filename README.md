@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Project Page](https://img.shields.io/badge/Project%20Page-555555.svg)](https://your-project-page-url)
-[![Paper arXiv](https://img.shields.io/badge/Paper-arXiv-B31B1B.svg)](https://arxiv.org/abs/your_id)
+[![Paper arXiv](https://img.shields.io/badge/Paper-arXiv-B31B1B.svg)](https://arxiv.org/abs/2601.12636)
 [![Paper CvF](https://img.shields.io/badge/Paper-CvF-1E90FF.svg)](https://openaccess.thecvf.com/content/your_paper)
 
 
@@ -265,13 +265,14 @@ Citation
 If you find this repository useful, please consider citing our work 📝 and giving a star 🌟 :
 
 ```bibtex
-@InProceedings{chowdhury2026_wacv,
-    author    = {Satyaki Roy Chowdhury, Aswathnarayan Radhakrishnan, Hari Subramoni},
-    title     = {From Bands to Depth: Understanding Bathymetry Decision on Sentinel 2},
-    booktitle = {Proceedings of the Winter Conference on Applications of Computer Vision (WACV)},
-    month     = {},
-    year      = {2026},
-    pages     = {}
+@misc{chowdhury2026bandsdepthunderstandingbathymetry,
+      title={From Bands to Depth: Understanding Bathymetry Decisions on Sentinel-2}, 
+      author={Satyaki Roy Chowdhury and Aswathnarayan Radhakrishnan and Hsiao Jou Hsu and Hari Subramoni and Joachim Moortgat},
+      year={2026},
+      eprint={2601.12636},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2601.12636}, 
 }
 ```
 
