@@ -12,7 +12,7 @@ This paper proposes a practical and interpretable satellite-derived bathymetry (
 
 
 Features
-- A structured training and inference script ```From_Bands_to_Depth/bandstodepth/s2_initial.py``` for utilising Sentinel-2 images.
+- A structured training and inference script ```From_Bands_to_Depth/src/s2_initial.py``` for utilising Sentinel-2 images.
 - A leave-one-band-out analysis that ranks band importance in line with shallow-water optics
 - An ablation-based CAM for satellite based depth estimation task (A-CAM-R) that yields spatially faithful explanations.
 
