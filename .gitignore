@@ -23,7 +23,7 @@ dist/
 model_final*
 checkpoint/
 weights/
-*/model_final_initial
+*/model_final
 */model*.pth
 
 # Allow small demo tiles in sample_images/

@@ -648,34 +648,72 @@ from skimage.feature import canny
 from skimage.util import img_as_ubyte
 from scipy.ndimage import gaussian_filter, uniform_filter
 from tqdm.auto import tqdm
+from pathlib import Path
 
-# ============== User Config ==============
-FOLDER = '/home/chowdhury.207/From_Bands_to_Depth'
-sys.path.append(FOLDER)
-MAIN_FOLDER = FOLDER
-Main_Folder2 = '/home/chowdhury.207/From_Bands_to_Depth/Results'
+import os, sys
+from pathlib import Path
+import torch
 
+# ============== Robust User Config ==============
+# User can set either:
+#   FOLDER = "From_Bands_to_Depth"          (relative)
+#   FOLDER = "/abs/path/From_Bands_to_Depth" (absolute)
+FOLDER = "From_Bands_to_Depth"
+
+HERE = Path(__file__).resolve()
+
+# If you run src/CAM.py, repo root is typically one level above src/
+DEFAULT_ROOT = HERE.parents[1]   # .../From_Bands_to_Depth
+# (If your layout differs, adjust parents[k])
+
+ROOT = Path(os.getenv("BANDS2DEPTH_ROOT", FOLDER)).expanduser()
+if not ROOT.is_absolute():
+    # Anchor relative paths to the *repo root*, not cwd
+    # If FOLDER is just "From_Bands_to_Depth", we interpret it as:
+    #   DEFAULT_ROOT if DEFAULT_ROOT.name == "From_Bands_to_Depth"
+    # otherwise: DEFAULT_ROOT / FOLDER
+    if DEFAULT_ROOT.name == ROOT.name:
+        ROOT = DEFAULT_ROOT
+    else:
+        ROOT = (DEFAULT_ROOT / ROOT).resolve()
+else:
+    ROOT = ROOT.resolve()
+
+# Ensure imports work
+sys.path.insert(0, str(ROOT))
+
+MAIN_FOLDER  = ROOT
+Main_Folder2 = ROOT / "Results"
+SAMPLE_DIR = ROOT / "sample_images"
 # Tiles to run (ONLY these three)
-TILES_TO_RUN = ["349", "359", "377"]  
+TILES_TO_RUN = ["349", "359", "377"]
 
 # Dataset/site config (Agia Napa)
-SAMPLE_DIR = "/home/chowdhury.207/From_Bands_to_Depth/sample_images"     # Make sure to adjust it according to your file path
-IMG_FOLDER   = SAMPLE_DIR + "/img_{}.tif"
-SFM_FOLDER   = SAMPLE_DIR + "/sfm_{}.tif"
-LIDAR_FOLDER = SAMPLE_DIR + "/depth_{}.tif"
-
+IMG_FOLDER   = str(SAMPLE_DIR / "img_{}.tif")
+SFM_FOLDER   = str(SAMPLE_DIR / "sfm_{}.tif")
+LIDAR_FOLDER = str(SAMPLE_DIR / "depth_{}.tif")
 
 # Model config
 from bathymetry.swin_bathyunet import UNetWithAttention
-MODEL_WEIGHTS   = os.path.join(MAIN_FOLDER, 'model_final_initial')
-LAST_CONV_HINT  = 'decoder'   # heuristic substring to choose last conv
-DEVICE          = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
+MODEL_WEIGHTS  = ROOT / "model_final"
+LAST_CONV_HINT = "decoder"
+DEVICE         = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
 # Experiment config
-KEEP_PERCENTS = [20, 30, 50]       # retention levels (% of pixels kept)
-MAX_TILES     = None               # <--- IGNORE MAX_TILES FOR THIS VERSION
-SAVE_DIR      = os.path.join(Main_Folder2,'acamr_results_sample3')  
-os.makedirs(SAVE_DIR, exist_ok=True)
+KEEP_PERCENTS = [20, 30, 50]
+MAX_TILES     = None
+SAVE_DIR      = Main_Folder2 / "acamr_results_sample"
+SAVE_DIR.mkdir(parents=True, exist_ok=True)
+
+# Fail-fast checks (so you don't get the empty-tiles surprise)
+if not SAMPLE_DIR.exists():
+    raise FileNotFoundError(f"SAMPLE_DIR not found: {SAMPLE_DIR}\nResolved ROOT={ROOT}")
+if not MODEL_WEIGHTS.exists():
+    raise FileNotFoundError(f"MODEL_WEIGHTS not found: {MODEL_WEIGHTS}\nResolved ROOT={ROOT}")
+
+print("Resolved ROOT:", ROOT)
+print("Resolved SAMPLE_DIR:", SAMPLE_DIR)
+
 
 # Depth normalization (meters, positive magnitude)
 norm_param_depth = -14.556  # Agia Napa
