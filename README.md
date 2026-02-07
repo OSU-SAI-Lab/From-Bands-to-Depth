@@ -1,7 +1,6 @@
 # From Bands to Depth: Understanding Bathymetry Decisions on Sentinel 2 [WACV 2026]
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Project Page](https://img.shields.io/badge/Project%20Page-555555.svg)](https://your-project-page-url)
 [![Paper arXiv](https://img.shields.io/badge/Paper-arXiv-B31B1B.svg)](https://arxiv.org/abs/2601.12636)
 [![Paper CvF](https://img.shields.io/badge/Paper-CvF-1E90FF.svg)](https://openaccess.thecvf.com/content/your_paper)
 
