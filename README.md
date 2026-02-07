@@ -242,8 +242,7 @@ From_Bands_to_Depth/
 ├── sample_images/
 ├── src/
 │   └── bathymetry/
-├── Results/
-├── model_final/
+├── model_final
 ├── requirements.txt
 ├── requirements.yml
 ├── job.sh
