@@ -232,8 +232,7 @@ You can download it from the command line as well:
 huggingface-cli download rcsatyaki/Swin-BathyUNet \
     --include "model_final" --local-dir ./models
 ```
-
-6. For an example implementation as in the paper, load the model above from Hugging Face and simply run: 
+For an example implementation as in the paper, load the model above from Hugging Face and simply run: 
 ```
 python src/CAM.py
 ```
