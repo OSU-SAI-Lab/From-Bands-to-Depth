@@ -262,14 +262,13 @@ Citation
 If you find this repository useful, please consider citing our work 📝 and giving a star 🌟 :
 
 ```bibtex
-@misc{chowdhury2026bandsdepthunderstandingbathymetry,
-      title={From Bands to Depth: Understanding Bathymetry Decisions on Sentinel-2}, 
-      author={Satyaki Roy Chowdhury and Aswathnarayan Radhakrishnan and Hsiao Jou Hsu and Hari Subramoni and Joachim Moortgat},
-      year={2026},
-      eprint={2601.12636},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2601.12636}, 
+@InProceedings{Chowdhury_2026_WACV,
+    author    = {Chowdhury, Satyaki Roy and Radhakrishnan, Aswathnarayan and Subramoni, Hari},
+    title     = {From Bands to Depth: Understanding Bathymetry Decisions on Sentinel-2},
+    booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
+    month     = {March},
+    year      = {2026},
+    pages     = {2063-2072}
 }
 ```
 
