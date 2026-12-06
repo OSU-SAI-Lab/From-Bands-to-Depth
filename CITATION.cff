@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite the paper below."
 type: software
 title: "From Bands to Depth: Understanding Bathymetry Decisions on Sentinel-2"
-license: MIT
+license: BSD-3-Clause
 authors:
   - family-names: "Chowdhury"
     given-names: "Satyaki Roy"

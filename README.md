@@ -1,6 +1,6 @@
 # From Bands to Depth: Understanding Bathymetry Decisions on Sentinel 2 [WACV 2026]
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: BSD 3-Clause](https://img.shields.io/badge/License-BSD_3--Clause-blue.svg)](LICENSE)
 [![Paper arXiv](https://img.shields.io/badge/Paper-arXiv-B31B1B.svg)](https://arxiv.org/abs/2601.12636)
 [![Paper CvF](https://img.shields.io/badge/Paper-CvF-1E90FF.svg)](https://openaccess.thecvf.com/content/WACV2026/papers/Chowdhury_From_Bands_to_Depth_Understanding_Bathymetry_Decisions_on_Sentinel-2_WACV_2026_paper.pdf)
 
