@@ -1,0 +1,40 @@
+name: Proposal
+description: Suggest an extension such as a new model, analysis, sensor, or dataset support.
+title: "[Proposal]: "
+labels: ["proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please open a proposal before starting a substantial pull request. See [CONTRIBUTING.md](https://github.com/OSU-SAI-Lab/From-Bands-to-Depth/blob/main/CONTRIBUTING.md).
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Motivation
+      description: "What problem does this solve, or what research question does it help answer?"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: "Which files it would touch, and its inputs and outputs. New models should follow the (B, C, H, W) → (B, 1, H, W) interface."
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Effect on the paper's results
+      description: "Could this change the outputs of the existing scripts or their default settings?"
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      description: "Related papers, code, or datasets, and their licenses."
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Contribution rights
+      options:
+        - label: "I have the right to contribute the proposed material, including any data or code, under this repository's license."
+          required: true

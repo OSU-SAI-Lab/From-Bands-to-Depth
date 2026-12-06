@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: "https://github.com/OSU-SAI-Lab/From-Bands-to-Depth/blob/main/SECURITY.md"
+    about: "Report privately as described in SECURITY.md. Do not disclose vulnerabilities in a public issue."
+  - name: Read the paper
+    url: "https://arxiv.org/abs/2601.12636"
+    about: "Many questions about the method (A-CAM-R, leave-one-band-out analysis, failure modes) are answered in the paper."

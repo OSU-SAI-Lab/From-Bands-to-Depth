@@ -1,0 +1,29 @@
+name: Question
+description: Ask about the method, the paper, or applying the code to your own data.
+title: "[Question]: "
+labels: ["question"]
+body:
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Topic
+      options:
+        - The method or the paper
+        - Using my own data or a new site
+        - Plugging in my own model
+        - Pretrained weights
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: "If you are using your own data, describe it: sensor, bands, tile size, depth range, and reference depth source (LiDAR, SfM, sonar)."
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What you have checked
+      description: "Relevant README sections or paper sections you have already read."

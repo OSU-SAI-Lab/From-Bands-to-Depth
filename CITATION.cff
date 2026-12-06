@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+type: software
+title: "From Bands to Depth: Understanding Bathymetry Decisions on Sentinel-2"
+license: MIT
+authors:
+  - family-names: "Chowdhury"
+    given-names: "Satyaki Roy"
+  - family-names: "Radhakrishnan"
+    given-names: "Aswathnarayan"
+  - family-names: "Subramoni"
+    given-names: "Hari"
+    email: "subramoni.1@osu.edu"
+repository-code: "https://github.com/OSU-SAI-Lab/From-Bands-to-Depth"
+identifiers:
+  - type: url
+    value: "https://arxiv.org/abs/2601.12636"
+    description: "arXiv preprint"
+  - type: url
+    value: "https://openaccess.thecvf.com/content/WACV2026/papers/Chowdhury_From_Bands_to_Depth_Understanding_Bathymetry_Decisions_on_Sentinel-2_WACV_2026_paper.pdf"
+    description: "WACV 2026 paper (CVF Open Access)"
+keywords:
+  - "satellite-derived bathymetry"
+  - "Sentinel-2"
+  - "explainable AI"
+  - "class activation mapping"
+  - "Swin Transformer"
+  - "remote sensing"
+preferred-citation:
+  type: conference-paper
+  title: "From Bands to Depth: Understanding Bathymetry Decisions on Sentinel-2"
+  authors:
+    - family-names: "Chowdhury"
+      given-names: "Satyaki Roy"
+    - family-names: "Radhakrishnan"
+      given-names: "Aswathnarayan"
+    - family-names: "Subramoni"
+      given-names: "Hari"
+  collection-title: "Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)"
+  conference:
+    name: "IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)"
+  month: 3
+  year: 2026
+  start: 2063
+  end: 2072
+  url: "https://openaccess.thecvf.com/content/WACV2026/papers/Chowdhury_From_Bands_to_Depth_Understanding_Bathymetry_Decisions_on_Sentinel-2_WACV_2026_paper.pdf"

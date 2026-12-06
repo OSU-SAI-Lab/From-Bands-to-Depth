@@ -1,0 +1,55 @@
+name: Reproducibility problem
+description: The code runs, but your results differ from those reported in the paper.
+title: "[Reproducibility]: "
+labels: ["reproducibility"]
+body:
+  - type: input
+    id: commit
+    attributes:
+      label: Commit
+      description: "Output of `git rev-parse --short HEAD`."
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: Which result
+      options:
+        - Depth accuracy metrics (RMSE, MAE, etc.)
+        - Leave-one-band-out (LOBO) band importance
+        - Spectral-ratio analysis
+        - A-CAM-R maps / faithfulness
+        - Depth-binned error statistics
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: paper
+    attributes:
+      label: Reported result
+      description: "Table or figure number in the paper, and the values it reports."
+    validations:
+      required: true
+  - type: textarea
+    id: obtained
+    attributes:
+      label: Your result
+      description: "The values you obtained. Attach output files or plots if they help."
+    validations:
+      required: true
+  - type: dropdown
+    id: weights
+    attributes:
+      label: Model weights
+      options:
+        - Pretrained weights from Hugging Face
+        - Trained myself with src/s2_initial.py
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Setup
+      description: "Dataset and site, any changes to hyperparameters or norm_param_depth, random seed, number of runs, and hardware (GPU, CUDA, PyTorch version)."
+    validations:
+      required: true
