@@ -1,0 +1,63 @@
+name: Bug report
+description: Something in the code crashes, errors, or behaves incorrectly.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        If you can run the code but your numbers differ from the paper, use the **Reproducibility problem** template instead.
+        Do not attach restricted datasets or anything you are not allowed to share.
+  - type: input
+    id: commit
+    attributes:
+      label: Commit
+      description: "Output of `git rev-parse --short HEAD`."
+    validations:
+      required: true
+  - type: dropdown
+    id: script
+    attributes:
+      label: Script
+      options:
+        - src/CAM.py (A-CAM-R / sample inference)
+        - src/s2_initial.py (training and inference)
+        - src/bathymetry/ (model or analysis module)
+        - Installation / environment
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: "OS, Python, PyTorch, CUDA and GPU, GDAL and rasterio versions, conda or pip."
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: Data used
+      description: "Bundled sample images, MagicBathyNet (which site), or your own data. For your own data, give the tile size, number of bands, and depth range."
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: "The exact commands, plus any changes you made to paths, hyperparameters, or normalization constants."
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened
+      description: "Paste the full traceback or error output."
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
